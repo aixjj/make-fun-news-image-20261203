@@ -1,8 +1,24 @@
-# make.fun news-image entry — draft only, NOT submitted
+# make-fun-news-image-20261203
+
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/aixjj/make-fun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/aixjj/make-fun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+Sum up 3 December's world news in one image: a program that writes one image of the day's news (8 verified stories from 3 December 2026) to /output/entry.png.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
 
 Contest: "Sum up 3 December's world news in one image"
 Deadline: 2026-12-05 08:00 Beijing time. Prize: $100, top 50.
-Contest page (from earlier research): https://make.fun/bounty/news-image-20261203
+Contest page: https://make.fun/bounty/news-image-20261203
 
 ## Files
 - Code: `main.py` (Python 3, stdlib only — copies the bundled `entry.png` to the output dir). The original PIL drawing script is kept as `generate_image.py` for provenance; it is NOT the entry point.
@@ -48,7 +64,8 @@ Bottom footer: "Sources: BBC News, Reuters, AP, CNBC, Golf Digest • All storie
 - Deliverable: public GitHub repo, root main.ts (Node 22) or main.py (Python 3.13).
 - Image: PNG/JPEG <= 1 MiB, <= 1024x1024. No network. Two runs byte-identical. Plus transcript.
 
-## Still needed before submission (NOT done)
-- Lim's approval of the 8 stories, wording, and the image itself.
-- A public GitHub repo with main.py at root (+ transcript). Note: this draft is main.py (Python 3.13 allowed), so it fits the rules; the repo structure / submission command / kit (if any) still needs to be checked against the live contest page before submitting.
-- Lim's GitHub account and confirmation of how to submit.
+## Submission status
+- Public GitHub repo: https://github.com/aixjj/make-fun-news-image-20261203 (owner aixjj, created after the competition opened, MIT licence).
+- Claim file: `.makefun/owner.json` names the payout wallet.
+- GitHub About (set on GitHub before submitting): website https://make.fun/bounty/news-image-20261203, topic `makefun`.
+- Still needed to submit: a transcript bundle of the agent sessions that built the entry, and a Solana wallet signature of "make.fun entry v1" (10-minute validity, signed by the owner in the browser).
